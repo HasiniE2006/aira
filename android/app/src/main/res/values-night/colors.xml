@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget theme colors (dark) -->
+    <color name="widget_bg">#F0121212</color>
+    <color name="widget_text_title">#99888888</color>
+    <color name="widget_text_primary">#E0E0E0</color>
+    <color name="widget_text_secondary">#66888888</color>
+    <color name="widget_mic_idle">#B0B0B0</color>
+    <color name="widget_mic_waves">#E0E0E0</color>
+    <color name="widget_wave_bar">#AAFFFFFF</color>
+    <color name="widget_icon_primary">#E0E0E0</color>
+    <color name="widget_card_dim">#80000000</color>
+</resources>

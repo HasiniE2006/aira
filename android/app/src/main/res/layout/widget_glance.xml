@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:padding="20dp">
+
+    <!-- Line 1: Contextual Greeting (Small, elegant uppercase) -->
+    <TextView
+        android:id="@+id/glance_greeting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GOOD MORNING"
+        android:textSize="10sp"
+        android:textColor="@color/widget_text_title"
+        android:letterSpacing="0.3"
+        android:textAllCaps="true"
+        android:fontFamily="sans-serif-medium" />
+
+    <!-- Line 2: Primary Focus (Large, Bold Hero) -->
+    <TextView
+        android:id="@+id/glance_main"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Meeting at 3:00 PM"
+        android:textSize="22sp"
+        android:textColor="@color/widget_text_primary"
+        android:fontFamily="sans-serif-black"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:maxLines="1" />
+
+    <!-- Line 3: Subtle Tone (Descriptive & Light) -->
+    <TextView
+        android:id="@+id/glance_insight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="You're on track for today"
+        android:textSize="13sp"
+        android:textColor="@color/widget_text_secondary"
+        android:fontFamily="sans-serif-light"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/voice_widget_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/voice_widget_bg"
+    android:gravity="center">
+
+    <!-- Idle state: mic icon -->
+    <ImageView
+        android:id="@+id/voice_widget_icon"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_gravity="center"
+        android:src="@drawable/ic_mic_idle"
+        android:contentDescription="Tap to speak"
+        android:visibility="visible" />
+
+    <!-- Listening state: wave bars -->
+    <ImageView
+        android:id="@+id/voice_widget_waves"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center"
+        android:src="@drawable/ic_mic_listening"
+        android:contentDescription="Listening"
+        android:visibility="gone" />
+
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FFFFFF</color>
+
+    <!-- Widget theme colors (light) -->
+    <color name="widget_bg">#F0F5F5F5</color>
+    <color name="widget_text_title">#66444444</color>
+    <color name="widget_text_primary">#222222</color>
+    <color name="widget_text_secondary">#66444444</color>
+    <color name="widget_mic_idle">#555555</color>
+    <color name="widget_mic_waves">#333333</color>
+    <color name="widget_wave_bar">#AA333333</color>
+    <color name="widget_icon_primary">#555555</color>
+    <color name="widget_card_dim">#40000000</color>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AIRA</string>
+    <string name="widget_description">Shows the number of pending reminders</string>
+    <string name="voice_widget_description">Tap to speak a reminder</string>
+    <string name="quick_capture_widget_description">Instantly capture a reminder</string>
+</resources>

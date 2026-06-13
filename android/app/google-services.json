@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500524719337",
+    "project_id": "aira-8dd59",
+    "storage_bucket": "aira-8dd59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500524719337:android:4ec40491eebca0a5e16478",
+        "android_client_info": {
+          "package_name": "co.aira.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEK8BrAQpj59KGI34MV4y5h1shs2RY8aw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

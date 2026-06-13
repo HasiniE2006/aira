@@ -1,0 +1,45 @@
+# AIRA ProGuard Android Optimization (v19.6 "Zero Bloat") 🛡️🧹🤖
+# This file provides the advanced, aggressive optimizations for the AIRA "Invisible Assistant."
+
+# Optimization passes (default is 1, set to 5 for deeper analysis)
+-optimizationpasses 5
+
+# Allow access modification for deeper shrinking
+-allowaccessmodification
+
+# Don't preverify (useless on Android)
+-dontpreverify
+
+# --- Aggressive Rules ---
+
+# Remove unused Log.v calls to shrink binary and protect privacy
+-assumenosideeffects class android.util.Log {
+    public static int v(...);
+    public static int d(...);
+}
+
+# Add standard ProGuard optimization flags
+-optimizations !code/simplification/arithmetic,!field/*,!class/merging/*
+
+# Merge similar classes and interfaces
+-repackageclasses ''
+-allowaccessmodification
+
+# --- Protection ---
+
+# Keep source file names and line numbers for better stack traces (while obfuscated)
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile
+
+# Keep all annotations
+-keepattributes *Annotation*
+
+# Keep all native methods
+-keepclasseswithmembernames class * {
+    native <methods>;
+}
+
+# Keep all Parcelable classes
+-keep class * implements android.os.Parcelable {
+    public static final android.os.Parcelable$Creator *;
+}
